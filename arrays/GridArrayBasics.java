@@ -10,6 +10,8 @@ public class GridArrayBasics {
         };
         System.out.println(grid[0][0]);
         System.out.println(grid[0][2]);
+        System.out.println(grid[1][1]);
+        System.out.println(grid[2][2]);
 
     }
 
